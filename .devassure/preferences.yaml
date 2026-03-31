@@ -1,0 +1,5 @@
+browsers:
+  default:
+    browser: chromium
+    headless: false
+    workers: 4

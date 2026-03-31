@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+backend/data
+backend/public/uploads/*
+!backend/public/uploads/.gitkeep
+.DS_Store

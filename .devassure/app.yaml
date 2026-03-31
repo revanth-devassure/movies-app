@@ -1,0 +1,12 @@
+# App Configuration
+# This file contains the description of the web application
+# Documentation: https://devassure.com/docs/app-config
+# Example:
+# description: >
+#   about my app
+#   in multi line
+# rules:
+#   - User can't create more than 3 projects
+#   - Any data deleted can't be restored
+
+description: DevAssure web app allows user manangement, project management and viewining test logs and analytics
