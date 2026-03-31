@@ -5,6 +5,7 @@ import { LoginPage } from "./pages/auth/LoginPage.jsx";
 import { RegisterPage } from "./pages/auth/RegisterPage.jsx";
 import { MovieListPage } from "./pages/movies/MovieListPage.jsx";
 import { MovieDetailsPage } from "./pages/movies/MovieDetailsPage.jsx";
+import { PrivacyPolicyPage } from "./pages/PrivacyPolicyPage.jsx";
 import { SeatSelectionPage } from "./pages/user/SeatSelectionPage.jsx";
 import { BookingSummaryPage } from "./pages/user/BookingSummaryPage.jsx";
 import { BookingHistoryPage } from "./pages/user/BookingHistoryPage.jsx";
@@ -31,6 +32,7 @@ export default function App() {
         <Route path="/login" element={<LoginPage />} />
         <Route path="/register" element={<RegisterPage />} />
         <Route path="/movies/:movieId" element={<MovieDetailsPage />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
 
         <Route element={<ProtectedRoute allowedRoles={["USER", "ADMIN"]} />}>
           <Route path="/shows/:showId/seats" element={<SeatSelectionPage />} />
