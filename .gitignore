@@ -5,3 +5,5 @@ backend/data
 backend/public/uploads/*
 !backend/public/uploads/.gitkeep
 .DS_Store
+.devassure
+.devassure/*

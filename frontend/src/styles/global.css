@@ -151,6 +151,30 @@ textarea {
   padding: 2rem 0 4rem;
 }
 
+.site-footer {
+  width: min(1180px, calc(100vw - 2rem));
+  margin: 0 auto;
+  padding: 0 0 2rem;
+}
+
+.site-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.4rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}
+
+.site-footer__inner p {
+  margin: 0;
+}
+
+.site-footer__inner a {
+  color: var(--accent-deep);
+}
+
 .hero-panel,
 .panel,
 .movie-card,
@@ -238,6 +262,11 @@ textarea {
 .dashboard-grid {
   align-items: start;
   grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.7fr);
+}
+
+.policy-page {
+  width: min(860px, 100%);
+  margin: 0 auto;
 }
 
 .panel--wide {
@@ -465,6 +494,11 @@ p {
   .detail-hero,
   .movie-card {
     flex-direction: column;
+  }
+
+  .site-footer__inner {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .dashboard-grid {

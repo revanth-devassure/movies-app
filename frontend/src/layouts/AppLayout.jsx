@@ -77,6 +77,13 @@ export function AppLayout() {
       <main className="page-shell">
         <Outlet />
       </main>
+
+      <footer className="site-footer">
+        <div className="site-footer__inner">
+          <p>Movie Tickets</p>
+          <Link to="/privacy-policy">Privacy Policy</Link>
+        </div>
+      </footer>
     </div>
   );
 }
